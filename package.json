@@ -1,0 +1,11 @@
+{
+  "name": "exercicios-js",
+  "version": "1.0.0",
+  "description": "Biblioteca simples de funções JavaScript para atividade de Git, GitHub e Kanban.",
+  "main": "src/funcoes.js",
+  "scripts": {
+    "test": "node testes/testes.js"
+  },
+  "author": "João",
+  "license": "MIT"
+}
